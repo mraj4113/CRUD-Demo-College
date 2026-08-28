@@ -1,0 +1,8 @@
+com\college\democollege\model\College.class
+com\college\democollege\DemocollegeApplication.class
+com\college\democollege\model\Location.class
+com\college\democollege\service\collegeserv.class
+com\college\democollege\repository\collegerepo.class
+com\college\democollege\model\Courses.class
+com\college\democollege\controller\collegecont.class
+com\college\democollege\exception\GlobalExceptionHandler.class
